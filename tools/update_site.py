@@ -112,6 +112,10 @@ MODEL_NOTES = {
     "claude-code-agent": ("Aug 2026", "Sonnet 5"),
     "claude-code-multiagent": ("Aug 2026", "Sonnet 5"),
     "qwen3-next-80b-a3b-instruct": ("Jul 2026", None),    # its feed ended 2026-07-27; no successor
+    # added 2026-12-03: the two plug-in arms were stopped on 2026-12-02 (owner's
+    # decision, to save quota) while nowcasting the Nov 2026 target; no successor
+    "claude-code-agent-sonnet5": ("Nov 2026", None),
+    "gpt-6-astra-codex-agent": ("Nov 2026", None),
 }
 
 
